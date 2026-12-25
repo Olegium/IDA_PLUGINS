@@ -2,6 +2,8 @@
 
 скачано
 
+f3 подсветка топ
+ 
 ctrl + SHIFT + m AUTO RE FUNC
 
 CTRL + shift + D это поиск признаков антиотладки 
